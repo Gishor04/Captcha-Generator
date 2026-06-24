@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Captcha Generator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>Captcha Generator</header>
+
+      <div class="input_field captch_box">
+        <input type="text" value="Loading..." disabled />
+        <button class="refresh_button" title="Refresh Captcha">
+          <i class="fa-solid fa-rotate-right"></i>
+        </button>
+      </div>
+
+      <div class="input_field captch_input">
+        <input type="text" placeholder="Enter captcha" />
+      </div>
+
+      <div class="message">Entered captcha is correct</div>
+
+      <div class="input_field button disabled">
+        <button>Submit Captcha</button>
+      </div>
+
+      <div class="stats-section">
+        <div class="stats-title">
+          <i class="fa-solid fa-database"></i> MongoDB Live Stats
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number" id="totalAttempts">—</span>
+            <span class="stat-label">Total</span>
+          </div>
+          <div class="stat-card correct">
+            <span class="stat-number" id="correctAttempts">—</span>
+            <span class="stat-label">Correct</span>
+          </div>
+          <div class="stat-card incorrect">
+            <span class="stat-number" id="incorrectAttempts">—</span>
+            <span class="stat-label">Wrong</span>
+          </div>
+          <div class="stat-card rate">
+            <span class="stat-number" id="successRate">—</span>
+            <span class="stat-label">Success %</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
